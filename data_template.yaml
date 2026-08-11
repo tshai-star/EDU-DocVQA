@@ -1,0 +1,10 @@
+path: ./dataset  # Đường dẫn gốc (người dùng tự sửa theo máy của họ)
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: so_hieu
+  1: ngay_ban_hanh
+  2: trich_yeu
+  3: nguoi_ky

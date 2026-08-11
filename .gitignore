@@ -1,0 +1,22 @@
+# Bỏ qua dữ liệu thô và nhãn
+dataset/
+images_split/
+labels_split/
+*.zip
+*.rar
+
+# Bỏ qua các file trọng số và kết quả huấn luyện của mô hình
+runs/
+*.pt
+*.onnx
+phobert_results/
+
+# Bỏ qua các file hệ thống và cache của Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Bỏ qua môi trường ảo (nếu có)
+venv/
+env/
